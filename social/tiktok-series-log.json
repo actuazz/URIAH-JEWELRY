@@ -97,6 +97,30 @@
    "ring": "Etere",
    "kind": "feeling",
    "buffer_post_id": "6b0c7d4b29c771e720ce6dc1"
+  },
+  {
+   "n": 13,
+   "date": "2026-12-01",
+   "time": "21:10",
+   "ring": "Elisir",
+   "kind": "ring",
+   "buffer_post_id": "6b0ec2f2bc229a9418230d91"
+  },
+  {
+   "n": 14,
+   "date": "2026-12-01",
+   "time": "21:40",
+   "ring": "Elisir",
+   "kind": "price",
+   "buffer_post_id": "6b0ec3ad5d4fcbed98b7fc88"
+  },
+  {
+   "n": 15,
+   "date": "2026-12-01",
+   "time": "22:10",
+   "ring": "Elisir",
+   "kind": "feeling",
+   "buffer_post_id": "6b0ec3b03501cd6e7b9bc896"
   }
  ]
 }
