@@ -2,6 +2,7 @@
    A = the ring, B = the price (or the details), C = the feeling.
    Builds 1080x1440 JPEG cards and social/tiktok-series.json from js/catalog.js.
    Usage: node social/tiktok-cards/build.js <fonts-dir>  (fonts-dir holds node_modules/@fontsource/...) */
+   NOTE: tiktok-series.json now also holds the micro-setting rows from social/micro (every fourth day); re-running this script drops them.
 const fs = require('fs'), path = require('path');
 const { chromium } = require('playwright');
 const ROOT = path.resolve(__dirname, '../..');
