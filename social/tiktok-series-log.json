@@ -121,6 +121,30 @@
    "ring": "Elisir",
    "kind": "feeling",
    "buffer_post_id": "6b0ec3b03501cd6e7b9bc896"
+  },
+  {
+   "n": 16,
+   "date": "2026-12-02",
+   "time": "16:30",
+   "ring": "Micro-setting I",
+   "kind": "ring",
+   "buffer_post_id": "6b0fd087841a104dfb2c3a49"
+  },
+  {
+   "n": 17,
+   "date": "2026-12-02",
+   "time": "18:00",
+   "ring": "Micro-setting I",
+   "kind": "detail",
+   "buffer_post_id": "6b0fd092841a104dfb2c425b"
+  },
+  {
+   "n": 18,
+   "date": "2026-12-02",
+   "time": "20:23",
+   "ring": "Micro-setting I",
+   "kind": "feeling",
+   "buffer_post_id": "6b0fd096f9cba2d54a88f331"
   }
  ]
 }
