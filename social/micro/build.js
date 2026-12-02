@@ -53,15 +53,15 @@ const tags = '#VRIAH #MicroPave #MicroSetting #EngagementRing #FineJewellery';
 const msg = 'Book a private viewing on Messenger: m.me/61574694860431';
 
 const ROWS = [
-  { no: 'I', photo: 'bench-microscope', pos: 'center 30%', head: 'Set under the microscope.', sub: 'Micro-setting, at 10 to 40 times',
-    hook: 'We look at every small stone at up to 40 times magnification. Marriage asks for about the same attention to detail.',
-    text: 'Micro-setting is how VRIAH sets its small diamonds: by hand, at the bench, under a stereo microscope.',
-    bHead: 'What the microscope sees', list: ['Small diamonds, often about a millimetre across', 'Set by hand at 10 to 40 times magnification', 'Held by tiny beads of gold raised from the metal', 'Every stone level, evenly spaced and secure'],
+  { no: 'I', photo: 'bench-microscope', pos: 'center 30%', head: 'Set under the microscope.', sub: 'Stereo zoom, 7× to 45×, on a boom arm',
+    hook: 'We look at every small stone at up to 45 times magnification. Marriage asks for about the same attention to detail.',
+    text: 'Micro-setting is how VRIAH sets its small diamonds: by hand, at the bench, under a binocular or trinocular stereo zoom microscope on an articulating boom arm. The arm swings the optics over the ring, so the setter can work every angle at 7 to 45 times without moving the piece.',
+    bHead: 'What the microscope sees', list: ['Diamonds about 1.0 to 1.4 mm across', 'Seats cut with burs, a fraction of a millimetre deep', 'Beads raised from the gold with gravers', 'Every stone level, evenly spaced and secure'],
     feel: 'The smallest stones get the most patience.' },
   { no: 'II', photo: 'p007', pos: 'center 55%', head: 'Less metal. More light.', sub: 'Why micro pavé looks luxurious',
     hook: 'Less metal, more light. Same rule for the wedding budget: spend it where it shines.',
     text: 'In micro pavé the beads that hold each stone are so fine they almost disappear, so the diamonds run edge to edge and seem to float.',
-    bHead: 'Pavé vs micro pavé', list: ['<b>Pavé</b> is set by eye or with a loupe', '<b>Micro pavé</b> is set under a stereo microscope', 'Finer beads, so far less metal shows', 'The stones seem to float, edge to edge'],
+    bHead: 'Pavé vs micro pavé', list: ['<b>Pavé</b> is set by eye or with a loupe', '<b>Micro pavé</b> is set under a stereo zoom microscope', 'Finer beads, so far less metal shows', 'The stones seem to float, edge to edge'],
     feel: 'Many small things, done right. That is a marriage too.' },
   { no: 'III', photo: 'p008', pos: 'center 55%', head: 'Made to stay.', sub: 'Why good micro-setting lasts',
     hook: 'Every stone sits level and stays put. Built for forty years of washing the dishes together.',
