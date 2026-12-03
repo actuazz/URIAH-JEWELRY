@@ -145,6 +145,30 @@
    "ring": "Micro-setting I",
    "kind": "feeling",
    "buffer_post_id": "6b0fd096f9cba2d54a88f331"
+  },
+  {
+   "n": 19,
+   "date": "2026-12-03",
+   "time": "22:58",
+   "ring": "Emozione",
+   "kind": "ring",
+   "buffer_post_id": "6b117fee0e91d24230d465f2"
+  },
+  {
+   "n": 20,
+   "date": "2026-12-03",
+   "time": "23:23",
+   "ring": "Emozione",
+   "kind": "price",
+   "buffer_post_id": "6b118008a4f6933b6cc6d71a"
+  },
+  {
+   "n": 21,
+   "date": "2026-12-03",
+   "time": "23:48",
+   "ring": "Emozione",
+   "kind": "feeling",
+   "buffer_post_id": "6b118021a4f6933b6cc6e276"
   }
  ]
 }
